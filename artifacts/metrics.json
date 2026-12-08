@@ -1,0 +1,8 @@
+{
+    "accuracy": 0.8511386138613861,
+    "model_version": "resnet50-food101-v1",
+    "trained_on_batch": "none",
+    "gpus": 2,
+    "train_minutes": 64.77,
+    "student_id": "FA23-BCS-095"
+}

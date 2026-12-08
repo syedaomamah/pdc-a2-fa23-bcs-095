@@ -1,0 +1,18 @@
+{
+  "id": "syedaomamah/food101-training",
+  "title": "Food101 Training",
+  "code_file": "train.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "dansbecker/food-101",
+    "syedaomamah/food101-splits-fa23-bcs-095"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
