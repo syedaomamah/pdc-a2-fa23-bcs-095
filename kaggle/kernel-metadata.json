@@ -1,3 +1,4 @@
+
 {
   "id": "syedaomamah/food101-training",
   "title": "Food101 Training",
@@ -10,7 +11,9 @@
   "enable_internet": true,
   "dataset_sources": [
     "dansbecker/food-101",
-    "syedaomamah/food101-splits-fa23-bcs-095"
+    "syedaomamah/food101-splits-fa23-bcs-095",
+    "syedaomamah/food101-checkpoint-fa23-bcs-095",
+    "syedaomamah/food101-batches-fa23-bcs-095"
   ],
   "competition_sources": [],
   "kernel_sources": [],
